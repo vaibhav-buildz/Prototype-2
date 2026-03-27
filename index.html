@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blazion | The AI-Native Ecosystem</title>
+    <meta name="description" content="Blazion is an AI-native full-stack software creation and deployment ecosystem. One platform to design, build, deploy, and scale.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="cursor-glow"></div>
+    <!-- Scroll Watcher -->
+    <div data-scroll-watcher style="position: absolute; top: 0; height: 1px; width: 100%;"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar relative-z" id="navbar">
+        <div class="nav-container container">
+            <!-- Left -->
+            <a href="#" class="brand-logo">BLAZION</a>
+            
+            <!-- Center -->
+            <div class="nav-links desktop-nav">
+                <a href="#products">PRODUCTS</a>
+                <a href="#blog">BLOG</a>
+                <a href="#about">ABOUT</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+            
+            <!-- Right -->
+            <div class="nav-actions desktop-nav">
+                <a href="#signin" class="btn btn-ghost">SIGN IN</a>
+                <a href="#deploy" class="btn btn-glow-primary">GET EARLY ACCESS</a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle menu" id="mobile-toggle">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-overlay">
+        <div class="mobile-nav-links">
+            <a href="#products" class="stagger-link">PRODUCTS</a>
+            <a href="#blog" class="stagger-link">BLOG</a>
+            <a href="#about" class="stagger-link">ABOUT</a>
+            <a href="#contact" class="stagger-link">CONTACT</a>
+            <a href="#signin" class="stagger-link auth-link">SIGN IN</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero relative-z">
+        <canvas id="hero-particles" class="hero-canvas"></canvas>
+        <div class="hero-glow"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                <span class="word">BUILD</span> <span class="word">SMARTER.</span><br>
+                <span class="word">SHIP</span> <span class="word">FASTER.</span>
+            </h1>
+            <p class="hero-subtitle">The AI-native platform that replaces your entire dev stack. Design. Code. Deploy. Scale. One system.</p>
+            <div class="hero-actions">
+                <a href="#deploy" class="btn btn-primary btn-large btn-solid-blue">Try Now →</a>
+                <a href="#docs" class="btn btn-ghost border-ghost btn-large">See Products</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+    </header>
+
+    <!-- Content Wrapper for Sticky Hero Parallax -->
+    <div class="content-wrapper">
+
+    <!-- Marquee Bar -->
+    <section class="marquee-section relative-z">
+        <div class="marquee-track">
+            <!-- Content duplicated in JS for infinite scroll -->
+            <div class="marquee-content">
+                <span>500+ Early Users</span><span class="slash">/</span>
+                <span>AI-First Architecture</span><span class="slash">/</span>
+                <span>Design → Code → Deploy</span><span class="slash">/</span>
+                <span>Blazor · .NET 9 · PostgreSQL · Supabase</span><span class="slash">/</span>
+                <span>One Stack. Every Layer.</span><span class="slash">/</span>
+                <span>4 Products In Development</span><span class="slash">/</span>
+                <span>Built Different. ⚡</span><span class="slash">/</span>
+                <span>Open to Founders</span><span class="slash">/</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is Blazion / Mission -->
+    <section id="about" class="mission section-light relative-z fade-in-section">
+        <div class="bg-text" id="kinetic-text">SYSTEM</div>
+        <div class="mission-grid container relative-z">
+            <div class="mission-left">
+                <div class="vertical-line"></div>
+                <h3 class="mission-label">THE MISSION</h3>
+            </div>
+            <div class="mission-right slide-in-right">
+                <h2 class="mission-statement">
+                    We compress the entire software lifecycle into a single AI-driven system. 
+                    <br>No fragmented tools. No stitched stacks.
+                    <br>One platform — from idea to production.
+                </h2>
+                <blockquote class="mission-quote">
+                    Blazion is an AI-native full-stack creation and deployment ecosystem that replaces traditional development workflows with a single unified platform.
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Products -->
+    <section id="products" class="products container relative-z fade-in-section">
+        <div class="section-header flex-header">
+            <h2>LIVE PRODUCTS</h2>
+            <div class="badge-live"><span class="pulse-dot bg-green"></span> LIVE</div>
+        </div>
+        <div class="grid-layout">
+            <div class="card product-card live-card">
+                <div class="card-top">
+                    <h3>BLAZION STORE</h3>
+                    <div class="card-badge badge-green">LIVE</div>
+                </div>
+                <p>The API Marketplace. Discover, integrate, and monetize APIs.</p>
+                <div class="feature-tags">
+                    <span class="tag">OpenAPI Auto-Import</span>
+                    <span class="tag">Health Dashboard</span>
+                    <span class="tag">API Collections</span>
+                </div>
+                <a href="#" class="btn-text-primary">Use Now →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming Soon Products -->
+    <section class="upcoming container relative-z fade-in-section">
+        <div class="section-header flex-header">
+            <h2>COMING SOON</h2>
+            <div class="badge-upcoming"><span class="pulse-dot bg-amber"></span> IN DEVELOPMENT</div>
+        </div>
+        <div class="grid-layout">
+            <div class="card product-card upcoming-card">
+                <div class="card-top">
+                    <h3>BLAZION STUDIO</h3>
+                    <div class="card-badge badge-amber">Coming Soon</div>
+                </div>
+                <p class="upcoming-desc">AI Design-to-Code. Sketch interfaces, get production-ready full-stack apps.</p>
+                <a href="#" class="btn btn-ghost-amber">Join Waitlist →</a>
+            </div>
+            <div class="card product-card upcoming-card">
+                <div class="card-top">
+                    <h3>BLAZION CLOUD</h3>
+                    <div class="card-badge badge-amber">Coming Soon</div>
+                </div>
+                <p class="upcoming-desc">Deploy and scale anything. Hosting, compute, storage, pipelines.</p>
+                <a href="#" class="btn btn-ghost-amber">Join Waitlist →</a>
+            </div>
+            <div class="card product-card upcoming-card">
+                <div class="card-top">
+                    <h3>BLAZION INTELLIGENCE</h3>
+                    <div class="card-badge badge-amber">Coming Soon</div>
+                </div>
+                <p class="upcoming-desc">The AI layer. Code generation, API creation, schema design.</p>
+                <a href="#" class="btn btn-ghost-amber">Join Waitlist →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Blazion? -->
+    <section id="features" class="why-blazion container relative-z fade-in-section">
+        <h2 class="section-title-left">WHY BLAZION?</h2>
+        <div class="pillars-grid">
+            <div class="pillar stagger-pillar">
+                <div class="pillar-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+                </div>
+                <h4>AI-First</h4>
+                <p>Every layer powered by intelligence, not bolt-on AI added later.</p>
+            </div>
+            <div class="pillar-divider"></div>
+            <div class="pillar stagger-pillar">
+                <div class="pillar-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </div>
+                <h4>Unified Stack</h4>
+                <p>Design, code, deploy from one system. Zero context switching.</p>
+            </div>
+            <div class="pillar-divider desktop-only"></div>
+            <div class="pillar stagger-pillar">
+                <div class="pillar-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+                </div>
+                <h4>Developer-Friendly</h4>
+                <p>APIs, CLI, webhooks. Full control, your way.</p>
+            </div>
+            <div class="pillar-divider"></div>
+            <div class="pillar stagger-pillar">
+                <div class="pillar-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+                </div>
+                <h4>Built to Scale</h4>
+                <p>Indie dev to enterprise. Same platform, different power.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights -->
+    <section id="blog" class="insights relative-z fade-in-section">
+        <div class="container">
+            <div class="flex-header">
+                <h2>INSIGHTS</h2>
+                <a href="#" class="btn-ghost-link">View All Posts →</a>
+            </div>
+            <div class="grid-layout three-col-grid">
+                <a href="#" class="insight-card">
+                    <div class="insight-thumb thumb-startup"></div>
+                    <div class="insight-content">
+                        <span class="category-tag">STARTUP</span>
+                        <h3>Why We're Building Blazion in Public</h3>
+                        <div class="insight-meta">
+                            <span class="read-time">6 min read</span>
+                            <span class="read-more">Read More →</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="#" class="insight-card">
+                    <div class="insight-thumb thumb-aidev"></div>
+                    <div class="insight-content">
+                        <span class="category-tag">AI + DEV</span>
+                        <h3>Design-to-Code: The Future of Software Creation</h3>
+                        <div class="insight-meta">
+                            <span class="read-time">8 min read</span>
+                            <span class="read-more">Read More →</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="#" class="insight-card">
+                    <div class="insight-thumb thumb-product"></div>
+                    <div class="insight-content">
+                        <span class="category-tag">PRODUCT</span>
+                        <h3>Blazion Store: How We Built an API Marketplace</h3>
+                        <div class="insight-meta">
+                            <span class="read-time">5 min read</span>
+                            <span class="read-more">Read More →</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Early Believers -->
+    <section class="believers container relative-z fade-in-section">
+        <div class="grid-layout three-col-grid">
+            <div class="believer-card">
+                <div class="quote-mark">"</div>
+                <p class="quote-text">Blazion is the tool I didn't know I needed. Went from idea to deployed app in a day.</p>
+                <div class="believer-author">
+                    <div class="avatar bg-blue">RM</div>
+                    <div class="author-info">
+                        <span class="author-name">RAHUL M.</span>
+                        <span class="author-role">Indie Developer, Delhi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="believer-card">
+                <div class="quote-mark">"</div>
+                <p class="quote-text">Finally a platform that thinks like a founder, not an engineer.</p>
+                <div class="believer-author">
+                    <div class="avatar bg-cyan">PK</div>
+                    <div class="author-info">
+                        <span class="author-name">PRIYA K.</span>
+                        <span class="author-role">Non-Tech Founder, Bangalore</span>
+                    </div>
+                </div>
+            </div>
+            <div class="believer-card believer-cta-card">
+                <p class="cta-quote">Your review could be here.</p>
+                <p class="cta-subtext">Be our first public reviewer.</p>
+                <a href="#" class="btn btn-ghost border-ghost">Join Beta →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-strip relative-z fade-in-section">
+        <div class="container">
+            <div class="newsletter-flex">
+                <div class="newsletter-left">
+                    <h2>STAY IN THE LOOP.</h2>
+                    <p>New product launches + weekly AI and dev insights. No spam. Ever.</p>
+                </div>
+                <div class="newsletter-right" id="newsletter-form-container">
+                    <form class="newsletter-form-inline" id="newsletter-form">
+                        <input type="email" placeholder="your@email.com" required>
+                        <button type="submit" class="btn btn-primary btn-solid-blue">Subscribe →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer relative-z">
+        <div class="container">
+            <div class="footer-top">
+                <div class="brand-logo footer-logo">BLAZION</div>
+                <p class="footer-tagline">One Platform. Infinite Possibilities.</p>
+            </div>
+            <div class="footer-grid-links">
+                <div class="footer-col">
+                    <h4>PRODUCTS</h4>
+                    <a href="#">Blazion Store</a>
+                    <a href="#">Blazion Studio</a>
+                    <a href="#">Blazion Cloud</a>
+                    <a href="#">Blazion Intelligence</a>
+                </div>
+                <div class="footer-col">
+                    <h4>COMPANY</h4>
+                    <a href="#">About</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>LEGAL</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+                <div class="footer-col">
+                    <h4>CONNECT</h4>
+                    <a href="#">Twitter/X ↗</a>
+                    <a href="#">LinkedIn ↗</a>
+                    <a href="#">GitHub ↗</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">© 2025 Blazion Technologies. All rights reserved.</div>
+                <div class="footer-obsessed">Built with obsession ⚡</div>
+            </div>
+        </div>
+    </footer>
+
+    </div> <!-- End Content Wrapper -->
+
+    <script src="script.js"></script>
+</body>
+</html>
